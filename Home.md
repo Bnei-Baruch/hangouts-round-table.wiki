@@ -1,14 +1,14 @@
-This page is for operators of the hangouts-round-table system.
+This page is for operators of the Hangouts Round Table system.
 
-When an account is being created you are assigned with "space" this id will follow all the instructions below. Replace <space> with the value you receive.
+Once your account has been created you are assigned with a "space". The space identifier will appear in all the instructions below. Replace `<space>` with the value you've received.
 
-# Join buttons
-Join buttons enable participants and moderators to enter the workshop.
-There are several types of join buttons:
-1) Participant joining free table.
-2) Participant joining a fixed table.
-3) Moderator creating a moderated table.
-4) Participant joining any moderated table.
+# Join links
+Join links enable participants and moderators to enter the workshop.
+There are several types of join links:
+1. Participant joining a free table randomly.
+2. Participant joining a fixed table.
+3. Moderator creating a moderated table.
+4. Participant joining any moderated table.
 
 Embed a link into your website:
 ...
