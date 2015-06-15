@@ -5,6 +5,7 @@ Once your account has been created you are assigned with a "space". The space id
 # Join links
 Join links enable participants and moderators to enter the workshop.
 There are several types of join links:
+
 1. Participant joining a free table randomly.
 2. Participant joining a fixed table.
 3. Moderator creating a moderated table.
