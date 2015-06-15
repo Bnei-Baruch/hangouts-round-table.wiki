@@ -1,1 +1,2 @@
-Welcome to the hangouts-round-table wiki!
+This page is for operators of the hangouts-round-table system.
+
