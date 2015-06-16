@@ -1,6 +1,6 @@
 This page is for operators of the Hangouts Round Table system.
 
-Once your account has been created you are assigned with a "space". The space identifier will appear in all the instructions below. Replace `<space>` with the value you've received. Replace <language> with 2 character language code, e.g. `en`, `he`, `se`.
+Once your account has been created you are assigned with a "space". The space identifier will appear in all the instructions below. Replace `<space>` with the value you've received. Replace <language> with 2 character language code, e.g. `en` (English), `he` (Hebrew), `es` (Spanish).
 
 # Join links
 Join links enable participants and moderators to enter the workshop.
