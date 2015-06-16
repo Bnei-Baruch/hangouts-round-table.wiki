@@ -51,7 +51,24 @@ Get link of live broadcast in YouTube.com:
 ...
 
 Embed YouTube player into your website:
-...
+
+```html
+<div id="rtPlayerContainer"> Здесь будет плеер с трансляцией </div>
+<script src="https://rt.kbb1.com/components/onair-player/onair-player.js"></script>
+<script>
+var rt_player;
+initOnAirPlayer({
+  containerId: '<player container element ID>',
+  channelId: '<YouTube channel ID>',
+  width: <width in pixels>,
+  height: <height in pixels>,
+  callback: function (title, player) {
+    if (title) { rt_player = player; }
+  }
+});
+function mutePlayer() { rt_player.mute(); }
+</script>
+```
 
 # Chat
 There is one chat for all the hangouts round tables which everyone can view.
@@ -59,5 +76,4 @@ The administration panel for this chat is available from the instructors page.
 
 To embed the chat into your website:
 ...
-
 
