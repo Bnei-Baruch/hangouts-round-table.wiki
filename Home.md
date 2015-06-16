@@ -25,6 +25,25 @@ There are several types of join links:
 
     *Example:* Click [https://rt.kbb1.com/#/find-table/arvut/en](https://rt.kbb1.com/#/find-table/arvut/en) to open a page finding a moderated table in the space `arvut` with English language.
 
+## How to embed a join button enabled only when the broadcast is present
+
+The `toggleButton()` callback will receive `true` if the instructor has pressed the *Start* button on the instructor page:
+
+```html
+<script src="https://rt.kbb1.com/bower_components/webcomponentsjs/webcomponents.js"></script>
+<link rel="import" href="https://rt.kbb1.com/join-button-toggler.html">
+
+<script>
+    function toggleButton(enabled) {
+        console.log(enabled);
+    }   
+</script>
+
+<join-button-toggler space="default" onToggle="return toggleButton"></join-button-toggler>
+```
+
+Update the callback to do what you need e.g. enable or disable a button, change it's color etc.
+
 # YouTube player
 YouTube player is used to show participants the broadcast with the Focus Group.
 
@@ -40,6 +59,5 @@ The administration panel for this chat is available from the instructors page.
 
 To embed the chat into your website:
 ...
-
 
 
