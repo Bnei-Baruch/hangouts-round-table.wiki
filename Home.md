@@ -42,7 +42,7 @@ The `toggleButton()` callback will receive `true` if the instructor has pressed 
 <join-button-toggler space="default" onToggle="return toggleButton"></join-button-toggler>
 ```
 
-Update the callback to do what you need e.g. enable or disable a button, change it's color etc.
+Update the callback to do what you need e.g. enable or disable a button, change its color etc.
 
 # YouTube player
 YouTube player is used to show participants the broadcast with the Focus Group.
