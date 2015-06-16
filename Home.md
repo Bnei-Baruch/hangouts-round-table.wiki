@@ -9,7 +9,7 @@ There are several types of join links:
 1. Participant joining a free table randomly:
 `https://rt.kbb1.com/backend/spaces/<space>/tables/<2 character language code>/free`
 
-*Example:* Click [https://rt.kbb1.com/backend/spaces/default/tables/en/free](https://rt.kbb1.com/backend/spaces/default/tables/en/free) to join the space `default` with language `en`.
+    *Example:* Click [https://rt.kbb1.com/backend/spaces/default/tables/en/free](https://rt.kbb1.com/backend/spaces/default/tables/en/free) to join the space `default` with language `en`.
 
 2. Participant joining a fixed table.
 3. Moderator creating a moderated table.
