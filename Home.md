@@ -62,6 +62,9 @@ initOnAirPlayer({
   height: <height in pixels>,
   callback: function (title, player) {
     if (title) {
+      // Do something with the live event title and the player
+      // For example, save the player object to be able
+      // To mute the broadcast when needed
       videoPlayer = player;
     }
   }
