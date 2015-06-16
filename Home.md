@@ -75,5 +75,6 @@ There is one chat for all the hangouts round tables which everyone can view.
 The administration panel for this chat is available from the instructors page.
 
 To embed the chat into your website:
-...
-
+```html
+<iframe src="http://chat1.kbb1.com/?label=rt.kbb1.com.<space>&lang=<language>"></iframe>
+```
