@@ -50,20 +50,25 @@ YouTube player is used to show participants the broadcast with the Focus Group.
 Embed YouTube player into your website:
 
 ```html
-<div id="rtPlayerContainer"> Здесь будет плеер с трансляцией </div>
+<div id="<player container ID>">Here will appear the focus group broadcast player</div>
 <script src="https://rt.kbb1.com/components/onair-player/onair-player.js"></script>
 <script>
-var rt_player;
+var videoPlayer;
+
 initOnAirPlayer({
   containerId: '<player container element ID>',
   channelId: '<YouTube channel ID>',
   width: <width in pixels>,
   height: <height in pixels>,
   callback: function (title, player) {
-    if (title) { rt_player = player; }
+    if (title) {
+      videoPlayer = player;
+    }
   }
 });
-function mutePlayer() { rt_player.mute(); }
+function mutePlayer() {
+  videoPlayer.mute();
+}
 </script>
 ```
 
