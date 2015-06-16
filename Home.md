@@ -8,7 +8,7 @@ There are several types of join links:
 
 1. Participant joining a free table randomly:
 ```
-https://rt.kbb1.com/backend/spaces/<space>/tables/<2 character language code>/free
+https://rt.kbb1.com/backend/spaces/*<space>*/tables/<2 character language code>/free
 ```
 2. Participant joining a fixed table.
 3. Moderator creating a moderated table.
