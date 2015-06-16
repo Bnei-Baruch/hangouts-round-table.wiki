@@ -47,9 +47,6 @@ Update the callback to do what you need e.g. enable or disable a button, change 
 # YouTube player
 YouTube player is used to show participants the broadcast with the Focus Group.
 
-Get link of live broadcast in YouTube.com:
-...
-
 Embed YouTube player into your website:
 
 ```html
@@ -69,6 +66,10 @@ initOnAirPlayer({
 function mutePlayer() { rt_player.mute(); }
 </script>
 ```
+
+Note that you can get a direct link of live broadcast on YouTube.com, just click Links button in right bottom of the Hangout window:
+![Share YouTube broadcast link](http://i.imgur.com/HqJblTv.png)
+
 
 # Chat
 There is one chat for all the hangouts round tables which everyone can view.
