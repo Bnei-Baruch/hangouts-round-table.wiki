@@ -10,6 +10,7 @@ There are several types of join links:
 `https://rt.kbb1.com/backend/spaces/<space>/tables/<language>/free`
 
     *Will create table if no table exists:* **True**
+
     *Will create table if free table:* **False**
 
     *Example:* Click [https://rt.kbb1.com/backend/spaces/default/tables/en/free](https://rt.kbb1.com/backend/spaces/default/tables/en/free) to join the space `default` with language `en`.
@@ -19,6 +20,8 @@ There are several types of join links:
 
     *Will create table if no table exists:* **True**
 
+    *Will create table if free table:* **True**
+
     *Example:* Click [https://rt.kbb1.com/backend/spaces/sviva-tova/tables/he/fixed/ten-3](https://rt.kbb1.com/backend/spaces/sviva-tova/tables/he/fixed/ten-3) to join a fixed table in the space `sviva-tova` with language `he` and fixed sub-space `ten-3`.
 
 3. Moderator creating a moderated table.
@@ -26,11 +29,15 @@ There are several types of join links:
 
     *Will create table if no table exists:* **True**
 
+    *Will create table if free table:* **True**
+
     *Example:* Click [https://rt.kbb1.com/backend/spaces/mak-online/tables/ru/moderated](https://rt.kbb1.com/backend/spaces/mak-online/tables/ru/moderated) to create a moderated table in the space `mak-online` with Russian language.
 
 4. Participant joining any moderated table.
 
     *Will create table if no table exists:* **False**
+
+    *Will create table if free table:* **False**
 
     *Example:* Click [https://rt.kbb1.com/#/find-table/arvut/en](https://rt.kbb1.com/#/find-table/arvut/en) to open a page finding a moderated table in the space `arvut` with English language.
 
