@@ -10,6 +10,7 @@ There are several types of join links:
 `https://rt.kbb1.com/backend/spaces/<space>/tables/<language>/free`
 
     *Will create table if no table exists:* **True**
+    *Will create table if free table:* **False**
 
     *Example:* Click [https://rt.kbb1.com/backend/spaces/default/tables/en/free](https://rt.kbb1.com/backend/spaces/default/tables/en/free) to join the space `default` with language `en`.
 
