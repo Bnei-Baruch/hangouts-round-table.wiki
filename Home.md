@@ -41,6 +41,14 @@ There are several types of join links:
 
     *Example:* Click [https://rt.kbb1.com/#/find-table/arvut/en](https://rt.kbb1.com/#/find-table/arvut/en) to open a page finding a moderated table in the space `arvut` with English language.
 
+5. Participant validating they have enabled Round Table applicaion.
+
+    *Will create table if no table exists:* **False**
+
+    *Will create table if free table exists:* **False**
+
+    *Example:* Click [https://rt.kbb1.com/backend/validate/en](https://rt.kbb1.com/backend/validate/en) to open hangouts with Round Table application validation page.
+
 ## How to embed a join button enabled only when the broadcast is present
 
 The `toggleButton()` callback will receive `true` if the instructor has pressed the *Start* button on the instructor page:
