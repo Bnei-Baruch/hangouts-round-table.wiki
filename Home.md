@@ -64,7 +64,7 @@ The `toggleButton()` callback will receive `true` if the instructor has pressed 
     }   
 </script>
 
-<join-button-toggler space="default" onToggle="return toggleButton"></join-button-toggler>
+<join-button-toggler space="default" onToggle="toggleButton"></join-button-toggler>
 ```
 
 Update the callback to do what you need e.g. enable or disable a button, change its color etc.
